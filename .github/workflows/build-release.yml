@@ -1,0 +1,205 @@
+name: Build, Release & Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: mendeleevapp-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  FLUTTER_VERSION: stable
+
+jobs:
+  android:
+    name: Android APK
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: ${{ env.FLUTTER_VERSION }}
+          cache: true
+      - name: Set build number
+        run: sed -i "s/^version: .*/version: 1.0.0+${GITHUB_RUN_NUMBER}/" pubspec.yaml
+      - run: flutter pub get
+      - run: flutter build apk --release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error
+
+  windows:
+    name: Windows EXE
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - name: Set build number
+        shell: pwsh
+        run: |
+          (Get-Content pubspec.yaml -Raw) -replace '(?m)^version: .*$', "version: 1.0.0+$env:GITHUB_RUN_NUMBER" | Set-Content pubspec.yaml
+      - run: flutter pub get
+      - run: flutter build windows --release
+      - name: Package Windows app
+        shell: pwsh
+        run: Compress-Archive -Path build/windows/x64/runner/Release/* -DestinationPath Mendeleev-Windows-x64.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-exe
+          path: Mendeleev-Windows-x64.zip
+          if-no-files-found: error
+
+  linux:
+    name: Linux DEB
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - name: Install Linux build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang cmake ninja-build pkg-config libgtk-3-dev dpkg-dev
+      - name: Set build number
+        run: sed -i "s/^version: .*/version: 1.0.0+${GITHUB_RUN_NUMBER}/" pubspec.yaml
+      - run: flutter pub get
+      - run: flutter build linux --release
+      - name: Create Debian package
+        run: |
+          APP="build/linux/x64/release/bundle"
+          PKG="pkg/mendeleev"
+          mkdir -p "$PKG/DEBIAN" "$PKG/opt/mendeleev" "$PKG/usr/share/applications"
+          cp -a "$APP/." "$PKG/opt/mendeleev/"
+          cat > "$PKG/DEBIAN/control" <<EOF
+          Package: mendeleev
+          Version: 1.0.${GITHUB_RUN_NUMBER}
+          Section: education
+          Priority: optional
+          Architecture: amd64
+          Maintainer: amirali8912-farshchi
+          Description: Mendeleev periodic table application
+          EOF
+          cat > "$PKG/usr/share/applications/mendeleev.desktop" <<EOF
+          [Desktop Entry]
+          Name=Mendeleev
+          Comment=Periodic table application
+          Exec=/opt/mendeleev/mendeleev_app
+          Terminal=false
+          Type=Application
+          Categories=Education;Science;
+          EOF
+          dpkg-deb --build "$PKG" "Mendeleev-linux-amd64.deb"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-deb
+          path: Mendeleev-linux-amd64.deb
+          if-no-files-found: error
+
+  macos:
+    name: macOS DMG
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - name: Set build number
+        run: sed -i '' "s/^version: .*/version: 1.0.0+${GITHUB_RUN_NUMBER}/" pubspec.yaml
+      - run: flutter pub get
+      - run: flutter build macos --release
+      - name: Package DMG
+        run: |
+          hdiutil create -volname Mendeleev -srcfolder build/macos/Build/Products/Release/mendeleev_app.app -ov -format UDZO Mendeleev-macOS.dmg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos-dmg
+          path: Mendeleev-macOS.dmg
+          if-no-files-found: error
+
+  ios:
+    name: iOS unsigned IPA
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - name: Set build number
+        run: sed -i '' "s/^version: .*/version: 1.0.0+${GITHUB_RUN_NUMBER}/" pubspec.yaml
+      - run: flutter pub get
+      - run: flutter build ios --release --no-codesign
+      - name: Package unsigned IPA
+        run: |
+          mkdir -p Payload
+          cp -R build/ios/iphoneos/Runner.app Payload/
+          zip -r Mendeleev-iOS-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios-unsigned-ipa
+          path: Mendeleev-iOS-unsigned.ipa
+          if-no-files-found: error
+
+  web:
+    name: Web & GitHub Pages
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Build web
+        run: flutter build web --release --base-href "/${GITHUB_REPOSITORY#*/}/"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/web
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  release:
+    name: Publish GitHub Release
+    needs: [android, windows, linux, macos, ios, web]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: release-files
+          merge-multiple: true
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.0-build.${{ github.run_number }}
+          name: Mendeleev 1.0.0 (build ${{ github.run_number }})
+          target_commitish: ${{ github.sha }}
+          generate_release_notes: true
+          files: release-files/*
+          body: |
+            Automated builds from commit ${{ github.sha }}.
+
+            - Android: APK
+            - Windows: ZIP containing EXE and required runtime files
+            - Linux: Debian package (amd64)
+            - macOS: DMG (unsigned)
+            - iOS: unsigned IPA package. A signed IPA requires Apple Developer signing credentials and provisioning profile.
+            - Web: deployed to GitHub Pages.
