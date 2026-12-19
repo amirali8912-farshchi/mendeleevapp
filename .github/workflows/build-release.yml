@@ -124,7 +124,14 @@ jobs:
       - run: flutter build macos --release
       - name: Package DMG
         run: |
-          hdiutil create -volname Mendeleev -srcfolder build/macos/Build/Products/Release/mendeleev_app.app -ov -format UDZO Mendeleev-macOS.dmg
+          APP_PATH="build/macos/Build/Products/Release/mendeleev.app"
+          if [ ! -d "$APP_PATH" ]; then
+            echo "macOS app bundle not found: $APP_PATH"
+            echo "Available build products:"
+            find build/macos/Build/Products -maxdepth 3 -print || true
+            exit 1
+          fi
+          hdiutil create -volname Mendeleev -srcfolder "$APP_PATH" -ov -format UDZO Mendeleev-macOS.dmg
       - uses: actions/upload-artifact@v4
         with:
           name: macos-dmg
