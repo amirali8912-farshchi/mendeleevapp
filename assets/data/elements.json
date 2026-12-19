@@ -1,0 +1,1613 @@
+[
+ {
+  "id": 1,
+  "symbol": "H",
+  "name": "Hydrogen",
+  "persian_name": "هیدروژن",
+  "atomic_mass": "1.008",
+  "isotopes": [
+   {
+    "mass": 1,
+    "name_en": "Hydrogen-1",
+    "name_fa": "هیدروژن-۱",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 2,
+    "name_en": "Hydrogen-2",
+    "name_fa": "دوتریم",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 3,
+    "name_en": "Hydrogen-3",
+    "name_fa": "تریتیوم",
+    "stability": "radioactive",
+    "origin": "both"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "symbol": "He",
+  "name": "Helium",
+  "persian_name": "هلیم",
+  "atomic_mass": "4.0026",
+  "isotopes": [
+   {
+    "mass": 3,
+    "name_en": "Helium-3",
+    "name_fa": "هلیم-۳",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 4,
+    "name_en": "Helium-4",
+    "name_fa": "هلیم-۴",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 6,
+    "name_en": "Helium-6",
+    "name_fa": "هلیم-۶",
+    "stability": "radioactive",
+    "origin": "synthetic"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "symbol": "Li",
+  "name": "Lithium",
+  "persian_name": "لیتیم",
+  "atomic_mass": "6.94",
+  "isotopes": [
+   {
+    "mass": 6,
+    "name_en": "Lithium-6",
+    "name_fa": "لیتیم-۶",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 7,
+    "name_en": "Lithium-7",
+    "name_fa": "لیتیم-۷",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 8,
+    "name_en": "Lithium-8",
+    "name_fa": "لیتیم-۸",
+    "stability": "radioactive",
+    "origin": "synthetic"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "symbol": "Be",
+  "name": "Beryllium",
+  "persian_name": "بریلیم",
+  "atomic_mass": "9.0122",
+  "isotopes": [
+   {
+    "mass": 9,
+    "name_en": "Beryllium-9",
+    "name_fa": "بریلیم-۹",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 10,
+    "name_en": "Beryllium-10",
+    "name_fa": "بریلیم-۱۰",
+    "stability": "radioactive",
+    "origin": "natural"
+   },
+   {
+    "mass": 7,
+    "name_en": "Beryllium-7",
+    "name_fa": "بریلیم-۷",
+    "stability": "radioactive",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "symbol": "B",
+  "name": "Boron",
+  "persian_name": "بور",
+  "atomic_mass": "10.81",
+  "isotopes": [
+   {
+    "mass": 10,
+    "name_en": "Boron-10",
+    "name_fa": "بور-۱۰",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 11,
+    "name_en": "Boron-11",
+    "name_fa": "بور-۱۱",
+    "stability": "stable",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "symbol": "C",
+  "name": "Carbon",
+  "persian_name": "کربن",
+  "atomic_mass": "12.011",
+  "isotopes": [
+   {
+    "mass": 12,
+    "name_en": "Carbon-12",
+    "name_fa": "کربن-۱۲",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 13,
+    "name_en": "Carbon-13",
+    "name_fa": "کربن-۱۳",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 14,
+    "name_en": "Carbon-14",
+    "name_fa": "کربن-۱۴",
+    "stability": "radioactive",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "symbol": "N",
+  "name": "Nitrogen",
+  "persian_name": "نیتروژن",
+  "atomic_mass": "14.007",
+  "isotopes": [
+   {
+    "mass": 14,
+    "name_en": "Nitrogen-14",
+    "name_fa": "نیتروژن-۱۴",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 15,
+    "name_en": "Nitrogen-15",
+    "name_fa": "نیتروژن-۱۵",
+    "stability": "stable",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "symbol": "O",
+  "name": "Oxygen",
+  "persian_name": "اکسیژن",
+  "atomic_mass": "15.999",
+  "isotopes": [
+   {
+    "mass": 16,
+    "name_en": "Oxygen-16",
+    "name_fa": "اکسیژن-۱۶",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 17,
+    "name_en": "Oxygen-17",
+    "name_fa": "اکسیژن-۱۷",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 18,
+    "name_en": "Oxygen-18",
+    "name_fa": "اکسیژن-۱۸",
+    "stability": "stable",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "symbol": "F",
+  "name": "Fluorine",
+  "persian_name": "فلوئور",
+  "atomic_mass": "18.998",
+  "isotopes": [
+   {
+    "mass": 19,
+    "name_en": "Fluorine-19",
+    "name_fa": "فلوئور-۱۹",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 18,
+    "name_en": "Fluorine-18",
+    "name_fa": "فلوئور-۱۸",
+    "stability": "radioactive",
+    "origin": "synthetic"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "symbol": "Ne",
+  "name": "Neon",
+  "persian_name": "نئون",
+  "atomic_mass": "20.18",
+  "isotopes": [
+   {
+    "mass": 20,
+    "name_en": "Neon-20",
+    "name_fa": "نئون-۲۰",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 21,
+    "name_en": "Neon-21",
+    "name_fa": "نئون-۲۱",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 22,
+    "name_en": "Neon-22",
+    "name_fa": "نئون-۲۲",
+    "stability": "stable",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "symbol": "Na",
+  "name": "Sodium",
+  "persian_name": "سدیم",
+  "atomic_mass": "22.99",
+  "isotopes": [
+   {
+    "mass": 23,
+    "name_en": "Sodium-23",
+    "name_fa": "سدیم-۲۳",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 22,
+    "name_en": "Sodium-22",
+    "name_fa": "سدیم-۲۲",
+    "stability": "radioactive",
+    "origin": "synthetic"
+   },
+   {
+    "mass": 24,
+    "name_en": "Sodium-24",
+    "name_fa": "سدیم-۲۴",
+    "stability": "radioactive",
+    "origin": "synthetic"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "symbol": "Mg",
+  "name": "Magnesium",
+  "persian_name": "منیزیم",
+  "atomic_mass": "24.305",
+  "isotopes": [
+   {
+    "mass": 24,
+    "name_en": "Magnesium-24",
+    "name_fa": "منیزیم-۲۴",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 25,
+    "name_en": "Magnesium-25",
+    "name_fa": "منیزیم-۲۵",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 26,
+    "name_en": "Magnesium-26",
+    "name_fa": "منیزیم-۲۶",
+    "stability": "stable",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "symbol": "Al",
+  "name": "Aluminium",
+  "persian_name": "آلومینیوم",
+  "atomic_mass": "26.982",
+  "isotopes": [
+   {
+    "mass": 27,
+    "name_en": "Aluminium-27",
+    "name_fa": "آلومینیوم-۲۷",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 26,
+    "name_en": "Aluminium-26",
+    "name_fa": "آلومینیوم-۲۶",
+    "stability": "radioactive",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "symbol": "Si",
+  "name": "Silicon",
+  "persian_name": "سیلیسیم",
+  "atomic_mass": "28.085",
+  "isotopes": [
+   {
+    "mass": 28,
+    "name_en": "Silicon-28",
+    "name_fa": "سیلیسیم-۲۸",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 29,
+    "name_en": "Silicon-29",
+    "name_fa": "سیلیسیم-۲۹",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 30,
+    "name_en": "Silicon-30",
+    "name_fa": "سیلیسیم-۳۰",
+    "stability": "stable",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "symbol": "P",
+  "name": "Phosphorus",
+  "persian_name": "فسفر",
+  "atomic_mass": "30.974",
+  "isotopes": [
+   {
+    "mass": 31,
+    "name_en": "Phosphorus-31",
+    "name_fa": "فسفر-۳۱",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 32,
+    "name_en": "Phosphorus-32",
+    "name_fa": "فسفر-۳۲",
+    "stability": "radioactive",
+    "origin": "synthetic"
+   },
+   {
+    "mass": 33,
+    "name_en": "Phosphorus-33",
+    "name_fa": "فسفر-۳۳",
+    "stability": "radioactive",
+    "origin": "synthetic"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "symbol": "S",
+  "name": "Sulfur",
+  "persian_name": "گوگرد",
+  "atomic_mass": "32.06",
+  "isotopes": [
+   {
+    "mass": 32,
+    "name_en": "Sulfur-32",
+    "name_fa": "گوگرد-۳۲",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 33,
+    "name_en": "Sulfur-33",
+    "name_fa": "گوگرد-۳۳",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 34,
+    "name_en": "Sulfur-34",
+    "name_fa": "گوگرد-۳۴",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 35,
+    "name_en": "Sulfur-35",
+    "name_fa": "گوگرد-۳۵",
+    "stability": "radioactive",
+    "origin": "synthetic"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "symbol": "Cl",
+  "name": "Chlorine",
+  "persian_name": "کلر",
+  "atomic_mass": "35.45",
+  "isotopes": [
+   {
+    "mass": 35,
+    "name_en": "Chlorine-35",
+    "name_fa": "کلر-۳۵",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 37,
+    "name_en": "Chlorine-37",
+    "name_fa": "کلر-۳۷",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 36,
+    "name_en": "Chlorine-36",
+    "name_fa": "کلر-۳۶",
+    "stability": "radioactive",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "symbol": "Ar",
+  "name": "Argon",
+  "persian_name": "آرگون",
+  "atomic_mass": "39.948",
+  "isotopes": [
+   {
+    "mass": 36,
+    "name_en": "Argon-36",
+    "name_fa": "آرگون-۳۶",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 38,
+    "name_en": "Argon-38",
+    "name_fa": "آرگون-۳۸",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 40,
+    "name_en": "Argon-40",
+    "name_fa": "آرگون-۴۰",
+    "stability": "stable",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "symbol": "K",
+  "name": "Potassium",
+  "persian_name": "پتاسیم",
+  "atomic_mass": "39.098",
+  "isotopes": [
+   {
+    "mass": 39,
+    "name_en": "Potassium-39",
+    "name_fa": "پتاسیم-۳۹",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 40,
+    "name_en": "Potassium-40",
+    "name_fa": "پتاسیم-۴۰",
+    "stability": "radioactive",
+    "origin": "natural"
+   },
+   {
+    "mass": 41,
+    "name_en": "Potassium-41",
+    "name_fa": "پتاسیم-۴۱",
+    "stability": "stable",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "symbol": "Ca",
+  "name": "Calcium",
+  "persian_name": "کلسیم",
+  "atomic_mass": "40.078",
+  "isotopes": [
+   {
+    "mass": 40,
+    "name_en": "Calcium-40",
+    "name_fa": "کلسیم-۴۰",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 42,
+    "name_en": "Calcium-42",
+    "name_fa": "کلسیم-۴۲",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 43,
+    "name_en": "Calcium-43",
+    "name_fa": "کلسیم-۴۳",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 44,
+    "name_en": "Calcium-44",
+    "name_fa": "کلسیم-۴۴",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 46,
+    "name_en": "Calcium-46",
+    "name_fa": "کلسیم-۴۶",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 48,
+    "name_en": "Calcium-48",
+    "name_fa": "کلسیم-۴۸",
+    "stability": "stable",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "symbol": "Sc",
+  "name": "Scandium",
+  "persian_name": "اسکاندیم",
+  "atomic_mass": "44.96",
+  "isotopes": []
+ },
+ {
+  "id": 22,
+  "symbol": "Ti",
+  "name": "Titanium",
+  "persian_name": "تیتانیوم",
+  "atomic_mass": "47.87",
+  "isotopes": []
+ },
+ {
+  "id": 23,
+  "symbol": "V",
+  "name": "Vanadium",
+  "persian_name": "وانادیم",
+  "atomic_mass": "50.94",
+  "isotopes": []
+ },
+ {
+  "id": 24,
+  "symbol": "Cr",
+  "name": "Chromium",
+  "persian_name": "کروم",
+  "atomic_mass": "52",
+  "isotopes": []
+ },
+ {
+  "id": 25,
+  "symbol": "Mn",
+  "name": "Manganese",
+  "persian_name": "منگنز",
+  "atomic_mass": "54.94",
+  "isotopes": []
+ },
+ {
+  "id": 26,
+  "symbol": "Fe",
+  "name": "Iron",
+  "persian_name": "آهن",
+  "atomic_mass": "55.85",
+  "isotopes": [
+   {
+    "mass": 54,
+    "name_en": "Iron-54",
+    "name_fa": "آهن-۵۴",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 56,
+    "name_en": "Iron-56",
+    "name_fa": "آهن-۵۶",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 57,
+    "name_en": "Iron-57",
+    "name_fa": "آهن-۵۷",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 58,
+    "name_en": "Iron-58",
+    "name_fa": "آهن-۵۸",
+    "stability": "stable",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "symbol": "Co",
+  "name": "Cobalt",
+  "persian_name": "کبالت",
+  "atomic_mass": "58.93",
+  "isotopes": []
+ },
+ {
+  "id": 28,
+  "symbol": "Ni",
+  "name": "Nickel",
+  "persian_name": "نیکل",
+  "atomic_mass": "58.69",
+  "isotopes": []
+ },
+ {
+  "id": 29,
+  "symbol": "Cu",
+  "name": "Copper",
+  "persian_name": "مس",
+  "atomic_mass": "63.55",
+  "isotopes": [
+   {
+    "mass": 63,
+    "name_en": "Copper-63",
+    "name_fa": "مس-۶۳",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 65,
+    "name_en": "Copper-65",
+    "name_fa": "مس-۶۵",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 64,
+    "name_en": "Copper-64",
+    "name_fa": "مس-۶۴",
+    "stability": "radioactive",
+    "origin": "synthetic"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "symbol": "Zn",
+  "name": "Zinc",
+  "persian_name": "روی",
+  "atomic_mass": "65.38",
+  "isotopes": []
+ },
+ {
+  "id": 31,
+  "symbol": "Ga",
+  "name": "Gallium",
+  "persian_name": "گالیم",
+  "atomic_mass": "69.72",
+  "isotopes": []
+ },
+ {
+  "id": 32,
+  "symbol": "Ge",
+  "name": "Germanium",
+  "persian_name": "ژرمانیم",
+  "atomic_mass": "72.63",
+  "isotopes": []
+ },
+ {
+  "id": 33,
+  "symbol": "As",
+  "name": "Arsenic",
+  "persian_name": "آرسنیک",
+  "atomic_mass": "74.92",
+  "isotopes": []
+ },
+ {
+  "id": 34,
+  "symbol": "Se",
+  "name": "Selenium",
+  "persian_name": "سلنیم",
+  "atomic_mass": "78.97",
+  "isotopes": []
+ },
+ {
+  "id": 35,
+  "symbol": "Br",
+  "name": "Bromine",
+  "persian_name": "برم",
+  "atomic_mass": "79.9",
+  "isotopes": []
+ },
+ {
+  "id": 36,
+  "symbol": "Kr",
+  "name": "Krypton",
+  "persian_name": "کریپتون",
+  "atomic_mass": "83.8",
+  "isotopes": []
+ },
+ {
+  "id": 37,
+  "symbol": "Rb",
+  "name": "Rubidium",
+  "persian_name": "روبیدیم",
+  "atomic_mass": "85.47",
+  "isotopes": []
+ },
+ {
+  "id": 38,
+  "symbol": "Sr",
+  "name": "Strontium",
+  "persian_name": "استرانسیم",
+  "atomic_mass": "87.62",
+  "isotopes": []
+ },
+ {
+  "id": 39,
+  "symbol": "Y",
+  "name": "Yttrium",
+  "persian_name": "ایتریم",
+  "atomic_mass": "88.91",
+  "isotopes": []
+ },
+ {
+  "id": 40,
+  "symbol": "Zr",
+  "name": "Zirconium",
+  "persian_name": "زیرکونیم",
+  "atomic_mass": "91.22",
+  "isotopes": []
+ },
+ {
+  "id": 41,
+  "symbol": "Nb",
+  "name": "Niobium",
+  "persian_name": "نیوبیم",
+  "atomic_mass": "92.91",
+  "isotopes": []
+ },
+ {
+  "id": 42,
+  "symbol": "Mo",
+  "name": "Molybdenum",
+  "persian_name": "مولیبدن",
+  "atomic_mass": "95.95",
+  "isotopes": []
+ },
+ {
+  "id": 43,
+  "symbol": "Tc",
+  "name": "Technetium",
+  "persian_name": "تکنسیم",
+  "atomic_mass": "98",
+  "isotopes": []
+ },
+ {
+  "id": 44,
+  "symbol": "Ru",
+  "name": "Ruthenium",
+  "persian_name": "روتنیم",
+  "atomic_mass": "101.07",
+  "isotopes": []
+ },
+ {
+  "id": 45,
+  "symbol": "Rh",
+  "name": "Rhodium",
+  "persian_name": "رودیم",
+  "atomic_mass": "102.91",
+  "isotopes": []
+ },
+ {
+  "id": 46,
+  "symbol": "Pd",
+  "name": "Palladium",
+  "persian_name": "پالادیم",
+  "atomic_mass": "106.42",
+  "isotopes": []
+ },
+ {
+  "id": 47,
+  "symbol": "Ag",
+  "name": "Silver",
+  "persian_name": "نقره",
+  "atomic_mass": "107.87",
+  "isotopes": [
+   {
+    "mass": 107,
+    "name_en": "Silver-107",
+    "name_fa": "نقره-۱۰۷",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 109,
+    "name_en": "Silver-109",
+    "name_fa": "نقره-۱۰۹",
+    "stability": "stable",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "symbol": "Cd",
+  "name": "Cadmium",
+  "persian_name": "کادمیم",
+  "atomic_mass": "112.41",
+  "isotopes": []
+ },
+ {
+  "id": 49,
+  "symbol": "In",
+  "name": "Indium",
+  "persian_name": "ایندیم",
+  "atomic_mass": "114.82",
+  "isotopes": []
+ },
+ {
+  "id": 50,
+  "symbol": "Sn",
+  "name": "Tin",
+  "persian_name": "قلع",
+  "atomic_mass": "118.71",
+  "isotopes": []
+ },
+ {
+  "id": 51,
+  "symbol": "Sb",
+  "name": "Antimony",
+  "persian_name": "آنتیموان",
+  "atomic_mass": "121.76",
+  "isotopes": []
+ },
+ {
+  "id": 52,
+  "symbol": "Te",
+  "name": "Tellurium",
+  "persian_name": "تلوریم",
+  "atomic_mass": "127.6",
+  "isotopes": []
+ },
+ {
+  "id": 53,
+  "symbol": "I",
+  "name": "Iodine",
+  "persian_name": "ید",
+  "atomic_mass": "126.9",
+  "isotopes": [
+   {
+    "mass": 127,
+    "name_en": "Iodine-127",
+    "name_fa": "ید-۱۲۷",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 129,
+    "name_en": "Iodine-129",
+    "name_fa": "ید-۱۲۹",
+    "stability": "radioactive",
+    "origin": "natural"
+   },
+   {
+    "mass": 131,
+    "name_en": "Iodine-131",
+    "name_fa": "ید-۱۳۱",
+    "stability": "radioactive",
+    "origin": "synthetic"
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "symbol": "Xe",
+  "name": "Xenon",
+  "persian_name": "زنون",
+  "atomic_mass": "131.29",
+  "isotopes": []
+ },
+ {
+  "id": 55,
+  "symbol": "Cs",
+  "name": "Caesium",
+  "persian_name": "سزیم",
+  "atomic_mass": "132.91",
+  "isotopes": []
+ },
+ {
+  "id": 56,
+  "symbol": "Ba",
+  "name": "Barium",
+  "persian_name": "باریم",
+  "atomic_mass": "137.33",
+  "isotopes": []
+ },
+ {
+  "id": 57,
+  "symbol": "La",
+  "name": "Lanthanum",
+  "persian_name": "لانتان",
+  "atomic_mass": "138.91",
+  "isotopes": []
+ },
+ {
+  "id": 58,
+  "symbol": "Ce",
+  "name": "Cerium",
+  "persian_name": "سریم",
+  "atomic_mass": "140.12",
+  "isotopes": []
+ },
+ {
+  "id": 59,
+  "symbol": "Pr",
+  "name": "Praseodymium",
+  "persian_name": "پرازئودیمیم",
+  "atomic_mass": "140.91",
+  "isotopes": []
+ },
+ {
+  "id": 60,
+  "symbol": "Nd",
+  "name": "Neodymium",
+  "persian_name": "نئودیمیم",
+  "atomic_mass": "144.24",
+  "isotopes": []
+ },
+ {
+  "id": 61,
+  "symbol": "Pm",
+  "name": "Promethium",
+  "persian_name": "پرومتیم",
+  "atomic_mass": "145",
+  "isotopes": []
+ },
+ {
+  "id": 62,
+  "symbol": "Sm",
+  "name": "Samarium",
+  "persian_name": "ساماریم",
+  "atomic_mass": "150.36",
+  "isotopes": []
+ },
+ {
+  "id": 63,
+  "symbol": "Eu",
+  "name": "Europium",
+  "persian_name": "یوروپیم",
+  "atomic_mass": "151.96",
+  "isotopes": []
+ },
+ {
+  "id": 64,
+  "symbol": "Gd",
+  "name": "Gadolinium",
+  "persian_name": "گادولینیم",
+  "atomic_mass": "157.25",
+  "isotopes": []
+ },
+ {
+  "id": 65,
+  "symbol": "Tb",
+  "name": "Terbium",
+  "persian_name": "تربیم",
+  "atomic_mass": "158.93",
+  "isotopes": []
+ },
+ {
+  "id": 66,
+  "symbol": "Dy",
+  "name": "Dysprosium",
+  "persian_name": "دیسپروزیم",
+  "atomic_mass": "162.5",
+  "isotopes": []
+ },
+ {
+  "id": 67,
+  "symbol": "Ho",
+  "name": "Holmium",
+  "persian_name": "هولمیم",
+  "atomic_mass": "164.93",
+  "isotopes": []
+ },
+ {
+  "id": 68,
+  "symbol": "Er",
+  "name": "Erbium",
+  "persian_name": "اربیم",
+  "atomic_mass": "167.26",
+  "isotopes": []
+ },
+ {
+  "id": 69,
+  "symbol": "Tm",
+  "name": "Thulium",
+  "persian_name": "تولیم",
+  "atomic_mass": "168.93",
+  "isotopes": []
+ },
+ {
+  "id": 70,
+  "symbol": "Yb",
+  "name": "Ytterbium",
+  "persian_name": "ایتربیم",
+  "atomic_mass": "173.05",
+  "isotopes": []
+ },
+ {
+  "id": 71,
+  "symbol": "Lu",
+  "name": "Lutetium",
+  "persian_name": "لوتتیم",
+  "atomic_mass": "174.97",
+  "isotopes": []
+ },
+ {
+  "id": 72,
+  "symbol": "Hf",
+  "name": "Hafnium",
+  "persian_name": "هافنیم",
+  "atomic_mass": "178.49",
+  "isotopes": []
+ },
+ {
+  "id": 73,
+  "symbol": "Ta",
+  "name": "Tantalum",
+  "persian_name": "تانتال",
+  "atomic_mass": "180.95",
+  "isotopes": []
+ },
+ {
+  "id": 74,
+  "symbol": "W",
+  "name": "Tungsten",
+  "persian_name": "تنگستن",
+  "atomic_mass": "183.84",
+  "isotopes": []
+ },
+ {
+  "id": 75,
+  "symbol": "Re",
+  "name": "Rhenium",
+  "persian_name": "رنیم",
+  "atomic_mass": "186.21",
+  "isotopes": []
+ },
+ {
+  "id": 76,
+  "symbol": "Os",
+  "name": "Osmium",
+  "persian_name": "اسمیم",
+  "atomic_mass": "190.23",
+  "isotopes": []
+ },
+ {
+  "id": 77,
+  "symbol": "Ir",
+  "name": "Iridium",
+  "persian_name": "ایریدیم",
+  "atomic_mass": "192.22",
+  "isotopes": []
+ },
+ {
+  "id": 78,
+  "symbol": "Pt",
+  "name": "Platinum",
+  "persian_name": "پلاتین",
+  "atomic_mass": "195.08",
+  "isotopes": []
+ },
+ {
+  "id": 79,
+  "symbol": "Au",
+  "name": "Gold",
+  "persian_name": "طلا",
+  "atomic_mass": "196.97",
+  "isotopes": [
+   {
+    "mass": 197,
+    "name_en": "Gold-197",
+    "name_fa": "طلا-۱۹۷",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 198,
+    "name_en": "Gold-198",
+    "name_fa": "طلا-۱۹۸",
+    "stability": "radioactive",
+    "origin": "synthetic"
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "symbol": "Hg",
+  "name": "Mercury",
+  "persian_name": "جیوه",
+  "atomic_mass": "200.59",
+  "isotopes": []
+ },
+ {
+  "id": 81,
+  "symbol": "Tl",
+  "name": "Thallium",
+  "persian_name": "تالیم",
+  "atomic_mass": "204.38",
+  "isotopes": []
+ },
+ {
+  "id": 82,
+  "symbol": "Pb",
+  "name": "Lead",
+  "persian_name": "سرب",
+  "atomic_mass": "207.2",
+  "isotopes": [
+   {
+    "mass": 204,
+    "name_en": "Lead-204",
+    "name_fa": "سرب-۲۰۴",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 206,
+    "name_en": "Lead-206",
+    "name_fa": "سرب-۲۰۶",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 207,
+    "name_en": "Lead-207",
+    "name_fa": "سرب-۲۰۷",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 208,
+    "name_en": "Lead-208",
+    "name_fa": "سرب-۲۰۸",
+    "stability": "stable",
+    "origin": "natural"
+   },
+   {
+    "mass": 210,
+    "name_en": "Lead-210",
+    "name_fa": "سرب-۲۱۰",
+    "stability": "radioactive",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "symbol": "Bi",
+  "name": "Bismuth",
+  "persian_name": "بیسموت",
+  "atomic_mass": "208.98",
+  "isotopes": []
+ },
+ {
+  "id": 84,
+  "symbol": "Po",
+  "name": "Polonium",
+  "persian_name": "پولونیم",
+  "atomic_mass": "209",
+  "isotopes": []
+ },
+ {
+  "id": 85,
+  "symbol": "At",
+  "name": "Astatine",
+  "persian_name": "استاتین",
+  "atomic_mass": "210",
+  "isotopes": []
+ },
+ {
+  "id": 86,
+  "symbol": "Rn",
+  "name": "Radon",
+  "persian_name": "رادون",
+  "atomic_mass": "222",
+  "isotopes": []
+ },
+ {
+  "id": 87,
+  "symbol": "Fr",
+  "name": "Francium",
+  "persian_name": "فرانسیم",
+  "atomic_mass": "223",
+  "isotopes": []
+ },
+ {
+  "id": 88,
+  "symbol": "Ra",
+  "name": "Radium",
+  "persian_name": "رادیم",
+  "atomic_mass": "226",
+  "isotopes": []
+ },
+ {
+  "id": 89,
+  "symbol": "Ac",
+  "name": "Actinium",
+  "persian_name": "اکتینیم",
+  "atomic_mass": "227",
+  "isotopes": []
+ },
+ {
+  "id": 90,
+  "symbol": "Th",
+  "name": "Thorium",
+  "persian_name": "توریم",
+  "atomic_mass": "232.04",
+  "isotopes": [
+   {
+    "mass": 232,
+    "name_en": "Thorium-232",
+    "name_fa": "توریم-۲۳۲",
+    "stability": "radioactive",
+    "origin": "natural"
+   },
+   {
+    "mass": 230,
+    "name_en": "Thorium-230",
+    "name_fa": "توریم-۲۳۰",
+    "stability": "radioactive",
+    "origin": "natural"
+   },
+   {
+    "mass": 228,
+    "name_en": "Thorium-228",
+    "name_fa": "توریم-۲۲۸",
+    "stability": "radioactive",
+    "origin": "natural"
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "symbol": "Pa",
+  "name": "Protactinium",
+  "persian_name": "پروتاکتینیم",
+  "atomic_mass": "231.04",
+  "isotopes": []
+ },
+ {
+  "id": 92,
+  "symbol": "U",
+  "name": "Uranium",
+  "persian_name": "اورانیوم",
+  "atomic_mass": "238.03",
+  "isotopes": [
+   {
+    "mass": 234,
+    "name_en": "Uranium-234",
+    "name_fa": "اورانیوم-۲۳۴",
+    "stability": "radioactive",
+    "origin": "natural"
+   },
+   {
+    "mass": 235,
+    "name_en": "Uranium-235",
+    "name_fa": "اورانیوم-۲۳۵",
+    "stability": "radioactive",
+    "origin": "natural"
+   },
+   {
+    "mass": 238,
+    "name_en": "Uranium-238",
+    "name_fa": "اورانیوم-۲۳۸",
+    "stability": "radioactive",
+    "origin": "natural"
+   },
+   {
+    "mass": 233,
+    "name_en": "Uranium-233",
+    "name_fa": "اورانیوم-۲۳۳",
+    "stability": "radioactive",
+    "origin": "synthetic"
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "symbol": "Np",
+  "name": "Neptunium",
+  "persian_name": "نپتونیم",
+  "atomic_mass": "237",
+  "isotopes": []
+ },
+ {
+  "id": 94,
+  "symbol": "Pu",
+  "name": "Plutonium",
+  "persian_name": "پلوتونیم",
+  "atomic_mass": "244",
+  "isotopes": [
+   {
+    "mass": 238,
+    "name_en": "Plutonium-238",
+    "name_fa": "پلوتونیم-۲۳۸",
+    "stability": "radioactive",
+    "origin": "synthetic"
+   },
+   {
+    "mass": 239,
+    "name_en": "Plutonium-239",
+    "name_fa": "پلوتونیم-۲۳۹",
+    "stability": "radioactive",
+    "origin": "both"
+   },
+   {
+    "mass": 240,
+    "name_en": "Plutonium-240",
+    "name_fa": "پلوتونیم-۲۴۰",
+    "stability": "radioactive",
+    "origin": "both"
+   },
+   {
+    "mass": 241,
+    "name_en": "Plutonium-241",
+    "name_fa": "پلوتونیم-۲۴۱",
+    "stability": "radioactive",
+    "origin": "both"
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "symbol": "Am",
+  "name": "Americium",
+  "persian_name": "آمریسیم",
+  "atomic_mass": "243",
+  "isotopes": []
+ },
+ {
+  "id": 96,
+  "symbol": "Cm",
+  "name": "Curium",
+  "persian_name": "کوریم",
+  "atomic_mass": "247",
+  "isotopes": []
+ },
+ {
+  "id": 97,
+  "symbol": "Bk",
+  "name": "Berkelium",
+  "persian_name": "برکلیم",
+  "atomic_mass": "247",
+  "isotopes": []
+ },
+ {
+  "id": 98,
+  "symbol": "Cf",
+  "name": "Californium",
+  "persian_name": "کالیفرنیم",
+  "atomic_mass": "251",
+  "isotopes": []
+ },
+ {
+  "id": 99,
+  "symbol": "Es",
+  "name": "Einsteinium",
+  "persian_name": "اینشتینیم",
+  "atomic_mass": "252",
+  "isotopes": []
+ },
+ {
+  "id": 100,
+  "symbol": "Fm",
+  "name": "Fermium",
+  "persian_name": "فرمیم",
+  "atomic_mass": "257",
+  "isotopes": []
+ },
+ {
+  "id": 101,
+  "symbol": "Md",
+  "name": "Mendelevium",
+  "persian_name": "مندلیفیم",
+  "atomic_mass": "258",
+  "isotopes": []
+ },
+ {
+  "id": 102,
+  "symbol": "No",
+  "name": "Nobelium",
+  "persian_name": "نوبلیم",
+  "atomic_mass": "259",
+  "isotopes": []
+ },
+ {
+  "id": 103,
+  "symbol": "Lr",
+  "name": "Lawrencium",
+  "persian_name": "لارنسیم",
+  "atomic_mass": "262",
+  "isotopes": []
+ },
+ {
+  "id": 104,
+  "symbol": "Rf",
+  "name": "Rutherfordium",
+  "persian_name": "رادرفوردیم",
+  "atomic_mass": "267",
+  "isotopes": []
+ },
+ {
+  "id": 105,
+  "symbol": "Db",
+  "name": "Dubnium",
+  "persian_name": "دوبنیم",
+  "atomic_mass": "270",
+  "isotopes": []
+ },
+ {
+  "id": 106,
+  "symbol": "Sg",
+  "name": "Seaborgium",
+  "persian_name": "سیبورگیم",
+  "atomic_mass": "271",
+  "isotopes": []
+ },
+ {
+  "id": 107,
+  "symbol": "Bh",
+  "name": "Bohrium",
+  "persian_name": "بوهریم",
+  "atomic_mass": "270",
+  "isotopes": []
+ },
+ {
+  "id": 108,
+  "symbol": "Hs",
+  "name": "Hassium",
+  "persian_name": "هاسیم",
+  "atomic_mass": "277",
+  "isotopes": []
+ },
+ {
+  "id": 109,
+  "symbol": "Mt",
+  "name": "Meitnerium",
+  "persian_name": "مایتنریم",
+  "atomic_mass": "278",
+  "isotopes": []
+ },
+ {
+  "id": 110,
+  "symbol": "Ds",
+  "name": "Darmstadtium",
+  "persian_name": "دارمشتاتیم",
+  "atomic_mass": "281",
+  "isotopes": []
+ },
+ {
+  "id": 111,
+  "symbol": "Rg",
+  "name": "Roentgenium",
+  "persian_name": "رونتگنیم",
+  "atomic_mass": "282",
+  "isotopes": []
+ },
+ {
+  "id": 112,
+  "symbol": "Cn",
+  "name": "Copernicium",
+  "persian_name": "کوپرنیسیم",
+  "atomic_mass": "285",
+  "isotopes": []
+ },
+ {
+  "id": 113,
+  "symbol": "Nh",
+  "name": "Nihonium",
+  "persian_name": "نیهونیم",
+  "atomic_mass": "286",
+  "isotopes": []
+ },
+ {
+  "id": 114,
+  "symbol": "Fl",
+  "name": "Flerovium",
+  "persian_name": "فلروویم",
+  "atomic_mass": "289",
+  "isotopes": []
+ },
+ {
+  "id": 115,
+  "symbol": "Mc",
+  "name": "Moscovium",
+  "persian_name": "مسکوویم",
+  "atomic_mass": "290",
+  "isotopes": []
+ },
+ {
+  "id": 116,
+  "symbol": "Lv",
+  "name": "Livermorium",
+  "persian_name": "لیورموریم",
+  "atomic_mass": "293",
+  "isotopes": []
+ },
+ {
+  "id": 117,
+  "symbol": "Ts",
+  "name": "Tennessine",
+  "persian_name": "تنسین",
+  "atomic_mass": "294",
+  "isotopes": []
+ },
+ {
+  "id": 118,
+  "symbol": "Og",
+  "name": "Oganesson",
+  "persian_name": "اوگانسون",
+  "atomic_mass": "294",
+  "isotopes": [
+   {
+    "mass": 294,
+    "name_en": "Oganesson-294",
+    "name_fa": "اوگانسون-۲۹۴",
+    "stability": "radioactive",
+    "origin": "synthetic"
+   }
+  ]
+ }
+]
