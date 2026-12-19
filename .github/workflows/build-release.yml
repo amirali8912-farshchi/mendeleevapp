@@ -179,7 +179,7 @@ jobs:
       - name: Build web
         run: flutter build web --release --web-content-hash --no-web-resources-cdn --base-href "/${GITHUB_REPOSITORY#*/}/"
       - name: Version the service worker for this deployment
-        run: echo "// Deployment: ${GITHUB_SHA}" >> build/web/sw.js
+        run: echo "// Deployment ${GITHUB_SHA}" >> build/web/sw.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build/web
