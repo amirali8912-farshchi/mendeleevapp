@@ -73,7 +73,8 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y clang cmake ninja-build pkg-config libgtk-3-dev dpkg-dev
       - name: Set build number
-        run: sed -i "s/^version: .*/version: 1.0.0+${GITHUB_RUN_NUMBER}/" pubspec.yaml
+        run: |
+          sed -i "s/^version: .*/version: 1.0.0+${GITHUB_RUN_NUMBER}/" pubspec.yaml
       - run: flutter pub get
       - run: flutter build linux --release
       - name: Create Debian package
@@ -140,7 +141,8 @@ jobs:
           channel: stable
           cache: true
       - name: Set build number
-        run: sed -i '' "s/^version: .*/version: 1.0.0+${GITHUB_RUN_NUMBER}/" pubspec.yaml
+        run: |
+          sed -i '' "s/^version: .*/version: 1.0.0+${GITHUB_RUN_NUMBER}/" pubspec.yaml
       - run: flutter pub get
       - run: flutter build ios --release --no-codesign
       - name: Package unsigned IPA
